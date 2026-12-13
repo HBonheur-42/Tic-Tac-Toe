@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Tic Tac Toe</h1>
+      <p>Challenge a friend and get three in a row!</p>
+    </header>
+
+    <main>
+      <section class="players">
+        <div class="player">
+          <label for="player-one">Player 1 (X)</label>
+          <input
+            type="text"
+            id="player-one"
+            placeholder="Enter player 1 name"
+          />
+        </div>
+
+        <div class="player">
+          <label for="player-two">Player 2 (O)</label>
+          <input
+            type="text"
+            id="player-two"
+            placeholder="Enter player 2 name"
+          />
+        </div>
+      </section>
+
+      <section class="game-section">
+        <h2 id="game-status">Enter player names to begin</h2>
+
+        <div id="gameboard" class="gameboard"></div>
+      </section>
+
+      <section class="controls">
+        <button id="start-button">Start Game</button>
+        <button id="restart-button">Restart Game</button>
+      </section>
+
+      <section class="result">
+        <h2 id="result-message"></h2>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built by HIRWA UWITONZE Bonheur</p>
+    </footer>
+  </body>
+</html>
